@@ -93,6 +93,18 @@ The rider app: book local rides, rentals, airport trips and outstation tours, ch
 - Its own NestJS customer API deployed beside the main booking API behind Apache and PM2.
 U-Trav on Google Play: https://play.google.com/store/apps/details?id=com.utrav.user
 
+### Shifter - Goods Transport Platform
+Goods transport · Bengaluru · 2026 - present | Flutter, GetX, NestJS, MongoDB, Google Maps, Firebase, Razorpay
+
+Book a goods vehicle, from a two-wheeler for a parcel to a truck for a house move. Shifter 2.0 is live on Google Play.
+- Customer app, all mine: built in Flutter from the Figma designs - choose a vehicle, see the fare upfront, book now or schedule, add stops, track and chat with the driver, and view past trips.
+- Connected the app end to end with the live NestJS and MongoDB API: OTP login, bookings, Google Maps, live location and Firebase push notifications.
+- Driver backend, my additions: Driver Pass plans with Razorpay payments, and dispatch settings the admin controls - search radius per vehicle type, offer timers and fresh-GPS checks.
+- Also on the driver backend: wallet rules, database indexes, driver notifications and sign-up rules.
+Shifter customer app: https://play.google.com/store/apps/details?id=com.shifter.user
+Shifter Driver app: https://play.google.com/store/apps/details?id=com.shifter.driverapp
+Visit shifterr.in: https://shifterr.in
+
 ### Company Websites - utrav.in and 1us.co.in
 U-Trav and 1us · 2026 | React, Vite, Next.js, Apache, Let's Encrypt, Git
 
@@ -184,4 +196,4 @@ Interactive Power BI dashboard analysing Twitter performance data, built during 
 
 - English, Hindi, Kannada (fluent); Telugu (conversational)
 
-Last updated: 2026-11-17
+Last updated: 2026-12-01
