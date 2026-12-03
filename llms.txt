@@ -31,8 +31,9 @@ Bangalore, India | Jul 2026 - Present
 - Own the backend of a production platform, now complete and live - a 406-route NestJS/TypeScript REST API over MongoDB and Redis - and built the Flutter driver app end to end; integrated the customer app and the Next.js admin panel (UI by a teammate) with the live API.
 - Built and launched U-Trav Driver on Google Play (10K+ downloads): 20+ screens from Figma with GetX in 10 languages, background ride-request and cancellation pushes over FCM, and regular signed releases; took the U-Trav rider app (1K+) live with backend, live tracking and SOS integration.
 - Built features end to end: Driver Pass subscriptions (Razorpay, Cashfree and Stripe orders activated by payment webhook, admin-managed plans), outstation dispatch, SOS, and an AI support assistant on the Claude API grounded in admin FAQs and the driver's account state.
+- Also building Shifter, the same company's goods-transport platform on Google Play: built the Flutter customer app, co-develop the driver app, own the NestJS backend and deployed it to production.
 - Run production on DigitalOcean: deployed the APIs (Apache, PM2), admin panel and utrav.in and 1us.co.in websites (UI by teammates) with SSL, MSG91 SMS and all code in Git.
-- Measured performance pass: PDF rendering 2.94 s to 614 ms (4.8x) with a shared headless Chrome pool, admin bookings payload 10,503 to 779 bytes (92.6%) with gzip, deadlines on all 26 outbound HTTP calls, exchange-rate caching with last-known-good fallback, MongoDB pool tuning.
+- Measured performance pass: PDF rendering 2.94 s to 614 ms (4.8x) with a shared headless Chrome pool, admin bookings payload 10,503 to 779 bytes (92.6%) with gzip, deadlines on all 26 outbound HTTP calls, MongoDB pool tuning.
 - Hardened API security and auditability: Helmet headers, rate limiting on OTP and login, JWT secret in environment config, an access review of all 406 endpoints, and a staff audit trail with before/after values and CSV export.
 
 ### Gundal Business Private Limited - System Administrator (Full-Stack Web Developer Responsibilities)
@@ -70,7 +71,7 @@ Remote | Jan 2024 - Aug 2024
 - Backend and APIs: Node.js, NestJS, Express, Flask, Spring Boot, REST API design, JWT authentication, role-based access control (RBAC), Mongoose, WebSockets (Socket.IO), payment webhooks, cron jobs, Puppeteer, Swagger/OpenAPI, Postman
 - Frontend and Mobile: React, Vite, Next.js, Ant Design, Bootstrap, SCSS, responsive design, server-side rendering; Flutter, Dart, GetX, Android and iOS builds, Firebase Cloud Messaging, push notifications, localization, Figma UI/UX design and design-to-code
 - Databases and Caching: MongoDB, MySQL, Redis, schema and index design, aggregation pipelines, geospatial queries, query optimization
-- Cloud, DevOps and Integrations: DigitalOcean, AWS, MongoDB Atlas, Docker, Kubernetes, Linux and Windows Server administration, Apache, Nginx, PM2, CI/CD, Git, GitHub, Google Play Console; Razorpay, Stripe, Cashfree, MSG91 (SMS, WhatsApp), Firebase, Google Maps Platform, Anthropic Claude API
+- Cloud, DevOps and Integrations: DigitalOcean, AWS, MongoDB Atlas, Docker, Kubernetes, Linux and Windows Server admin, Apache, Nginx, PM2, CI/CD, Git, GitHub, Google Play Console; Razorpay, Stripe, Cashfree, MSG91 (SMS, WhatsApp), Firebase, Google Maps, Claude API
 - Security and Practices: VAPT, OWASP Top 10, SQL Injection, XSS, CSRF, secure code review, rate limiting, security headers, secrets management, TLS/SSL; Burp Suite, OWASP ZAP, Kali Linux, Nmap, Nessus, Splunk (SIEM), Wireshark; Agile/Scrum, SSDLC, unit testing
 
 ## Projects
@@ -202,4 +203,4 @@ Interactive Power BI dashboard analysing Twitter performance data, built during 
 
 - English, Hindi, Kannada (fluent); Telugu (conversational)
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
